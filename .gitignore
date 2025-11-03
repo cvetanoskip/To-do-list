@@ -42,6 +42,7 @@ next-env.d.ts
 
 node_modules
 .next
+data/
 .env
 .DS_Store
 todos.sqlite
