@@ -52,6 +52,13 @@ pnpm dev
 # or
 bun dev
 ```
+4. If you want to run the app in Docker (recommended for consistent environment):
+## Create the data folder for SQLite persistence:
+mkdir data
+## Build the Docker image:
+docker compose build
+## Start the container:
+docker compose up
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
